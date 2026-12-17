@@ -1,0 +1,42 @@
+p{
+    color:brown;
+    text-align:center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    line-height:30px;
+}
+h1{
+    text-align:center;
+    font-family:georgia;
+    color:red;
+}
+
+h3{
+    text-align:center;
+    color:black;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+h4{
+    text-align:center;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+a{
+    color:rgb(6, 105, 6);
+    text-decoration:none;
+    text-align:center;
+}
+
+button{
+    color:blueviolet;
+    background-color: white;;
+}
+
+textarea{
+   color:#000000;
+   text-align:center;
+}
+
+span{
+    text-decoration:underline;
+}

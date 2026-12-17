@@ -1,0 +1,103 @@
+h3{
+    background-color: aqua !important;
+}
+
+
+*{
+    font-family:'Courier New';
+}
+
+h3,h1{
+    color:#b92b27;
+}
+
+
+#login{
+    color:#b92b27b9;
+    background-color:white;
+}
+#signup{
+   background-color:white;
+   color:black;
+}
+
+.upvote{
+    color:aliceblue;
+    background-color:blueviolet;
+}
+
+
+p+h3{
+    background-color:blueviolet;
+}
+
+p a{
+    color:chocolate;
+}
+
+input[type="text"]{
+    color:bisque;
+}
+
+input[type="text"]{
+    color:blue
+}
+
+.upvote:hover{
+    color:#b92b27;
+    background-color: aquamarine;
+}
+
+button:active{
+    background-color: blue;
+}
+
+/* input[type="radio"]:checked+label{
+         color: red;
+         font-weight: bold;
+} */
+
+div:nth-of-type(2n){
+    background-color: beige;
+}
+
+h1::first-letter{
+    color: burlywood;
+}
+
+ /* p::first-line{
+    color: brown;
+}  */
+
+div p::first-line{
+    background-color: burlywood;
+}
+
+#answer{
+    background-color: bisque;
+}
+
+/* div[id="myId"] p{
+    color: blue;
+} */
+
+h3:hover{
+    text-decoration: line-through;
+}
+
+p:active{
+    font-weight: bold;
+}
+
+input[type="radio"]:checked + label {
+    font-weight: bolder;
+    color: aqua;
+}
+
+p::selection{
+    background-color: azure;
+}
+
+
+
+

@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>मुख्तसर सीरत-ए-रसूल ﷺ</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #e9e1c9;
+    font-family: "Noto Sans Devanagari", sans-serif;
+    color: #171717;
+}
+
+/* =========================
+   PAGE
+========================= */
+
+.poster {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 15px auto;
+    padding: 8mm;
+    background: #f8f2df;
+    position: relative;
+    border: 2px solid #b48a28;
+    box-shadow: 0 0 20px rgba(0,0,0,.15);
+}
+
+/* Decorative outer border */
+
+.poster::before {
+    content: "";
+    position: absolute;
+    inset: 4mm;
+    border: 1px solid #b48a28;
+    pointer-events: none;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    height: 20mm;
+    background: #075b36;
+    color: white;
+    border-radius: 5px;
+    border-bottom: 3px solid #c79b38;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    z-index: 2;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: .5px;
+}
+
+.header::before,
+.header::after {
+    content: "◇";
+    color: #d3a747;
+    font-size: 34px;
+    position: absolute;
+}
+
+.header::before {
+    left: 35%;
+}
+
+.header::after {
+    right: 35%;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.main {
+    margin-top: 6mm;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5mm;
+    position: relative;
+    z-index: 2;
+}
+
+/* =========================
+   GENERAL BOX
+========================= */
+
+.section-title {
+    background: #075b36;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 4px;
+
+    font-weight: 800;
+    font-size: 14px;
+    margin: 10px 0 7px;
+
+    border-bottom: 2px solid #c79b38;
+}
+
+.gold-title {
+    background: #b68b2d;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+p {
+    font-size: 10px;
+    line-height: 1.55;
+    margin: 5px 0;
+    text-align: justify;
+}
+
+.small-text {
+    font-size: 9px;
+    line-height: 1.45;
+}
+
+/* =========================
+   NUMBERED LIST
+========================= */
+
+.number-list {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.number-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+    margin: 7px 0;
+
+    font-size: 9.5px;
+    line-height: 1.45;
+}
+
+.number {
+    flex: 0 0 20px;
+    height: 20px;
+    width: 20px;
+
+    background: #075b36;
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 10px;
+    font-weight: bold;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 7px 0;
+    font-size: 8.5px;
+}
+
+.info-table td,
+.info-table th {
+    border: 1px solid #b99c60;
+    padding: 4px;
+}
+
+.info-table th {
+    background: #eee1bc;
+    color: #075b36;
+    font-weight: 800;
+}
+
+/* =========================
+   RIGHT PROMO PANEL
+========================= */
+
+.right-panel {
+    padding-left: 4px;
+}
+
+/* Quran */
+
+.quran {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.quran-arabic {
+    font-family: "Noto Naskh Arabic", serif;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.quran-hindi {
+    font-size: 9px;
+    margin-top: 4px;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    text-align: center;
+    position: relative;
+    min-height: 75mm;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    border-bottom: 1px solid #c49a3a;
+}
+
+.hero-small-title {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.arabic-title {
+    font-family: "Noto Naskh Arabic", serif;
+    color: #075b36;
+    font-size: 50px;
+    font-weight: 700;
+
+    text-shadow:
+        1px 1px 0 #c49a3a,
+        -1px -1px 0 #c49a3a;
+
+    direction: rtl;
+}
+
+.hero-subtitle {
+    font-size: 17px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+/* Mosque placeholder */
+
+.mosque {
+    width: 100%;
+    height: 35mm;
+    margin-top: -2mm;
+
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(248,242,223,.1),
+            rgba(248,242,223,.9)
+        ),
+        url("mosque.png") center/cover no-repeat;
+
+    opacity: .9;
+}
+
+/* =========================
+   QR SECTIONS
+========================= */
+
+.qr-section {
+    display: grid;
+    grid-template-columns: 1fr 34mm;
+
+    align-items: center;
+
+    min-height: 38mm;
+
+    padding: 6mm 0;
+
+    border-bottom: 1px solid #c49a3a;
+}
+
+.qr-text {
+    color: #075b36;
+    font-size: 12px;
+    line-height: 1.55;
+    font-weight: 700;
+    text-align: center;
+    padding: 0 8px;
+}
+
+/* Empty QR box */
+
+.qr-placeholder {
+    width: 30mm;
+    height: 30mm;
+
+    border: 1.5px dashed #4f8069;
+    border-radius: 5px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background: rgba(255,255,255,.35);
+
+    color: #333;
+    font-size: 10px;
+}
+
+/*
+To insert your QR code later:
+
+<div class="qr-placeholder">
+    <img src="your-qr.png">
+</div>
+*/
+
+.qr-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    margin-top: 5mm;
+
+    display: grid;
+    grid-template-columns: 30mm 1fr 30mm;
+    align-items: center;
+
+    gap: 5mm;
+}
+
+.logo {
+    width: 27mm;
+    height: 27mm;
+
+    border-radius: 50%;
+
+    object-fit: contain;
+}
+
+.footer-text {
+    text-align: center;
+    font-size: 9px;
+    line-height: 1.6;
+}
+
+.footer-text strong {
+    font-size: 10px;
+}
+
+.footer-text a {
+    color: #075b36;
+    text-decoration: underline;
+}
+
+.footer-logo {
+    width: 27mm;
+    height: 27mm;
+    object-fit: contain;
+}
+
+/* =========================
+   DECORATION
+========================= */
+
+.gold-line {
+    height: 2px;
+    background: #c49a3a;
+    margin: 8px 0;
+}
+
+.decorative {
+    text-align: center;
+    color: #b38a2d;
+    font-size: 22px;
+}
+
+/* =========================
+   PRINT
+========================= */
+
+@media print {
+
+    body {
+        background: white;
+    }
+
+    .poster {
+        margin: 0;
+        width: 210mm;
+        min-height: 297mm;
+        box-shadow: none;
+        page-break-after: always;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width: 900px) {
+
+    .poster {
+        width: 100%;
+        min-height: auto;
+        margin: 0;
+        padding: 15px;
+    }
+
+    .main {
+        grid-template-columns: 1fr;
+    }
+
+    .header h1 {
+        font-size: 18px;
+    }
+
+    .arabic-title {
+        font-size: 42px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="poster">
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+        <h1>मुख्तसर सीरत-ए-रसूल ﷺ</h1>
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <div class="main">
+
+        <!-- =====================================
+             LEFT COLUMN
+        ====================================== -->
+
+        <section>
+
+            <div class="section-title">
+                हुक्म-ए-रसूल ﷺ के अमली तकाज़े
+            </div>
+
+            <p>
+                रसूलुल्लाह ﷺ ने इस्लाम की मुकम्मल तालीमात को
+                अपनी जिंदगी में अमल करके दिखाया। आपकी सीरत
+                इंसानियत के लिए रहमत, हिदायत, इंसाफ और
+                बेहतर अखलाक का बेहतरीन नमूना है।
+            </p>
+
+            <ol class="number-list">
+
+                <li>
+                    <span class="number">1</span>
+                    <span>
+                        अल्लाह के सिवा किसी की इबादत न करें और
+                        किसी के आगे सर न झुकाएँ।
+                    </span>
+                </li>
+
+                <li>
+                    <span class="number">2</span>
+                    <span>
+                        अल्लाह के सिवा किसी को मालिक, कारसाज़
+                        और मददगार न समझें।
+                    </span>
+                </li>
+
+                <li>
+                    <span class="number">3</span>
+                    <span>
+                        किसी पर भरोसा करते समय इंसाफ और
+                        सच्चाई को सामने रखें।
+                    </span>
+                </li>
+
+                <li>
+                    <span class="number">4</span>
+                    <span>
+                        अल्लाह से दुआ माँगें और जरूरतमंदों की
+                        मदद करें।
+                    </span>
+                </li>
+
+                <li>
+                    <span class="number">5</span>
+                    <span>
+                        रसूलुल्लाह ﷺ की तालीमात को अपनी जिंदगी
+                        का हिस्सा बनाएँ।
+                    </span>
+                </li>
+
+                <li>
+                    <span class="number">6</span>
+                    <span>
+                        हर हाल में सब्र, शुक्र और इंसाफ का
+                        रवैया अपनाएँ।
+                    </span>
+                </li>
+
+                <li>
+                    <span class="number">7</span>
+                    <span>
+                        दूसरों के अधिकारों का सम्मान करें और
+                        मानवता की सेवा करें।
+                    </span>
+                </li>
+
+                <li>
+                    <span class="number">8</span>
+                    <span>
+                        रसूलुल्लाह ﷺ की सीरत से सच्चाई,
+                        अमानत और रहमत सीखें।
+                    </span>
+                </li>
+
+            </ol>
+
+            <div class="section-title">
+                आप ﷺ का खुवाबात मुकम्मल
+            </div>
+
+            <p>
+                आपकी सीरत हमें ईमान, इंसाफ, शांति और
+                मानवता के लिए काम करने की प्रेरणा देती है।
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             MIDDLE COLUMN
+        ====================================== -->
+
+        <section>
+
+            <div class="section-title">
+                विलादत व वफात
+            </div>
+
+            <p>
+                आप ﷺ की विलादत 571 ई. में रबीउल-अव्वल
+                के महीने में हुई। आपकी जिंदगी इंसानियत
+                के लिए रहमत और हिदायत का स्रोत बनी।
+            </p>
+
+
+            <div class="section-title">
+                अज़वाज-ए-मुतह्हरात
+            </div>
+
+            <table class="info-table">
+
+                <tr>
+                    <th>क्रम</th>
+                    <th>नाम</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>हज़रत ख़दीजा رضي الله عنها</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>हज़रत सौदा رضي الله عنها</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>हज़रत आयशा رضي الله عنها</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>हज़रत हफ़्सा رضي الله عنها</td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td>हज़रत ज़ैनब رضي الله عنها</td>
+                </tr>
+
+                <tr>
+                    <td>6</td>
+                    <td>हज़रत उम्मे सलमा رضي الله عنها</td>
+                </tr>
+
+                <tr>
+                    <td>7</td>
+                    <td>हज़रत ज़ैनब बिन्त जह्श رضي الله عنها</td>
+                </tr>
+
+            </table>
+
+
+            <div class="gold-title">
+                बेटे
+            </div>
+
+            <p class="small-text">
+                हज़रत क़ासिम, हज़रत अब्दुल्लाह,
+                हज़रत इब्राहीम
+            </p>
+
+
+            <div class="gold-title">
+                बेटियाँ
+            </div>
+
+            <p class="small-text">
+                हज़रत ज़ैनब, हज़रत रुक़य्या,
+                हज़रत उम्मे कुलसूम, हज़रत फ़ातिमा
+            </p>
+
+
+            <div class="section-title">
+                नसब और नानियाँ
+            </div>
+
+            <p class="small-text">
+                हज़रत हाशिम, हज़रत अब्दुल मुत्तलिब,
+                हज़रत अब्दुल्लाह और अन्य बुज़ुर्गों का
+                संक्षिप्त परिचय।
+            </p>
+
+
+            <div class="section-title">
+                विलादत से नुबूवत तक
+            </div>
+
+            <ul class="number-list">
+
+                <li>
+                    <span class="number">1</span>
+                    <span>बचपन में हज़रत हलीमा सादिया رضي الله عنها के पास रहे।</span>
+                </li>
+
+                <li>
+                    <span class="number">2</span>
+                    <span>आप ﷺ ने बचपन से ही सच्चाई और अमानत का प्रदर्शन किया।</span>
+                </li>
+
+                <li>
+                    <span class="number">3</span>
+                    <span>आप ﷺ की जवानी पाकीज़गी और अच्छे अखलाक की मिसाल थी।</span>
+                </li>
+
+                <li>
+                    <span class="number">4</span>
+                    <span>40 वर्ष की आयु में आपको नुबूवत से नवाज़ा गया।</span>
+                </li>
+
+                <li>
+                    <span class="number">5</span>
+                    <span>मक्का में इस्लाम की दावत का आरंभ हुआ।</span>
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- =====================================
+             RIGHT COLUMN
+        ====================================== -->
+
+        <section class="right-panel">
+
+            <!-- Quran -->
+
+            <div class="quran">
+
+                <div class="quran-arabic">
+                    وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ
+                </div>
+
+                <div class="quran-hindi">
+                    और हमने आपको तमाम दुनिया वालों के लिए
+                    रहमत बनाकर भेजा है।
+                </div>
+
+            </div>
+
+
+            <!-- HERO -->
+
+            <div class="hero">
+
+                <div class="hero-small-title">
+                    मुख्तसर सीरत-ए-रसूल ﷺ
+                </div>
+
+                <div class="decorative">
+                    ❖ ✦ ❖
+                </div>
+
+                <div class="arabic-title">
+                    سیرت رسول
+                </div>
+
+                <div class="decorative">
+                    ✦ ❖ ✦
+                </div>
+
+                <div class="hero-subtitle">
+                    पढ़िए, समझिए और अमल कीजिए
+                </div>
+
+                <div class="mosque"></div>
+
+            </div>
+
+
+            <!-- QR 1 -->
+
+            <div class="qr-section">
+
+                <div class="qr-text">
+                    सीरत-उन-नबी ﷺ के पैग़ाम से
+                    मुस्तफ़ीद वाक़िफ़ियत के लिए
+                    दिए गये वीडियो QR कोड को स्कैन करें।
+                </div>
+
+                <div class="qr-placeholder">
+                    QR CODE<br>
+                    यहाँ रखें
+                </div>
+
+            </div>
+
+
+            <!-- QR 2 -->
+
+            <div class="qr-section">
+
+                <div class="qr-text">
+                    मुनाफ़ीद वाक़िफ़ियत के लिए
+                    वाट्सऐप चैनल जॉइन करें।
+                    दिए गये QR कोड को स्कैन करें।
+                </div>
+
+                <div class="qr-placeholder">
+                    QR CODE<br>
+                    यहाँ रखें
+                </div>
+
+            </div>
+
+
+            <!-- QR 3 -->
+
+            <div class="qr-section">
+
+                <div class="qr-text">
+                    सोशल मीडिया पर जमाअत-ए-इस्लामी
+                    हिंद, महाराष्ट्र की सरगर्मियों से
+                    वाक़िफ़ियत के लिए QR कोड स्कैन करें।
+                </div>
+
+                <div class="qr-placeholder">
+                    QR CODE<br>
+                    यहाँ रखें
+                </div>
+
+            </div>
+
+
+            <!-- FOOTER -->
+
+            <footer class="footer">
+
+                <img
+                    src="logo-left.png"
+                    class="logo"
+                    alt="Logo"
+                >
+
+                <div class="footer-text">
+
+                    <strong>
+                        मुफ़स्सिर इस्लामी मशरबेह,
+                        हल्क़-ए-महाराष्ट्र
+                    </strong>
+
+                    <br>
+
+                    जमाअत-ए-इस्लामी हिंद,
+                    हल्क़-ए-महाराष्ट्र
+
+                    <br>
+
+                    <a href="#">
+                        https://www.jihmaharashtra.org
+                    </a>
+
+                    <br>
+
+                    email:
+                    <a href="#">
+                        sufianijamaatatib@gmail.com
+                    </a>
+
+                </div>
+
+                <img
+                    src="logo-right.png"
+                    class="footer-logo"
+                    alt="JIH Logo"
+                >
+
+            </footer>
+
+        </section>
+
+    </div>
+
+</div>
+
+</body>
+</html>
